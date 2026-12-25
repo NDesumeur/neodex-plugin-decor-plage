@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorplage",
   "repo": "NDesumeur/neodex-plugin-decor-plage",
-  "version": "1.0.0",
-  "sha256": "1119894a4f0eb0970c4434282e6a0765fba2c17cf1c09573495e37a31c3ff71e",
-  "approvedAt": "2026-11-22T19:05:25.721Z",
+  "version": "1.1.0",
+  "sha256": "c8885fb3e15c67d3d94fe8c804719965311515d8ee29a13dcdf7c0680caa020d",
+  "approvedAt": "2026-12-25T02:28:42.118Z",
   "neobase": ">=4.1.0",
-  "signature": "YCXivnQ2aW0RuuBiCbWIXeHfquGKKTHJKo81IjaoI8UAy22Oz+aqtUzVgpxnoUGfvxKs9eZZO3vnvB+9kX2bAg=="
+  "signature": "8UQi0b5MRYiiHBQmh2yx21/Ik5taQ4oM6YxRNeWDtUptI2B5BW6scDhtKtR8KYBxmAdiIZYedC+smIfyuw7cAg=="
 }
